@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Allow: /features
+Allow: /pricing
+Disallow: /accounting/
+Disallow: /settings/
+
+Sitemap: https://managersyndicat.com/sitemap.xml

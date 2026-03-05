@@ -1,0 +1,32 @@
+@import "lenis/dist/lenis.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply font-sans text-ink;
+    background-color: #ffffff;
+  }
+  /* Fitts's Law: clear pointer feedback for interactive elements */
+  a, button {
+    cursor: pointer;
+  }
+  a[href], button:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-white transition-colors duration-200 hover:bg-accentHover focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border border-borderStrong bg-surfaceElevated px-5 py-2.5 text-sm font-medium text-ink transition-colors duration-200 hover:border-inkSubtle hover:bg-white focus:outline-none focus:ring-2 focus:ring-borderStrong focus:ring-offset-2;
+  }
+}
