@@ -1,6 +1,8 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { APP_URLS } from "../config";
+import { MobileMenu } from "./MobileMenu";
 
 const navItems: Array<
   | { to: string; label: string; type: "link" }
@@ -32,6 +34,8 @@ const item = {
 };
 
 export function Header() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
   return (
     <motion.header
       initial="hidden"
@@ -40,14 +44,26 @@ export function Header() {
       className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur-md"
     >
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-        <motion.div variants={item}>
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={() => setIsMenuOpen(true)}
+            className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-lg hover:bg-surface sm:hidden"
+            aria-label="Ouvrir le menu"
+          >
+            <span className="h-0.5 w-5 rounded-full bg-ink" />
+            <span className="h-0.5 w-5 rounded-full bg-ink" />
+            <span className="h-0.5 w-5 rounded-full bg-ink" />
+          </button>
+          <motion.div variants={item}>
           <Link
             to="/"
             className="font-display text-lg font-semibold tracking-tight text-ink"
           >
             ManagerSyndicat
-          </Link>
-        </motion.div>
+            </Link>
+          </motion.div>
+        </div>
         <nav className="flex flex-wrap items-center justify-end gap-1 sm:gap-2">
           {navItems.map((nav) => {
             if (nav.type === "separator") {
@@ -74,7 +90,7 @@ export function Header() {
             }
             if (nav.type === "cta") {
               return (
-                <motion.div key={nav.label} variants={item}>
+                <motion.div key={nav.label} variants={item} className="hidden sm:block">
                   <a
                     href={nav.href}
                     target="_blank"
@@ -87,13 +103,13 @@ export function Header() {
               );
             }
             return (
-              <motion.div key={nav.label} variants={item}>
-<a
-                href={nav.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-full border border-border bg-btnSecondary px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-btnSecondaryHover"
-              >
+              <motion.div key={nav.label} variants={item} className="hidden sm:block">
+                <a
+                  href={nav.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full border border-border bg-btnSecondary px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-btnSecondaryHover"
+                >
                   {nav.label}
                 </a>
               </motion.div>
@@ -101,6 +117,7 @@ export function Header() {
           })}
         </nav>
       </div>
+      <MobileMenu navItems={navItems} isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} />
     </motion.header>
   );
 }

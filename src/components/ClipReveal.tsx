@@ -20,7 +20,7 @@ export function ClipReveal({
   const Component = motion[as];
 
   return (
-    <div className={`overflow-hidden ${className}`}>
+    <div className={`overflow-hidden pb-[0.28em] ${className}`}>
       <Component
         initial={{ y: "100%" }}
         animate={{ y: "0%" }}
