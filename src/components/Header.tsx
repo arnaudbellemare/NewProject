@@ -41,24 +41,24 @@ export function Header() {
       initial="hidden"
       animate="visible"
       variants={container}
-      className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur-md"
+      className="sticky top-0 z-50 border-b border-white/[0.08] bg-[#0a0a0a]/95 backdrop-blur-md"
     >
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
         <div className="flex items-center gap-3">
           <button
             type="button"
             onClick={() => setIsMenuOpen(true)}
-            className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-lg hover:bg-surface sm:hidden"
+            className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-lg hover:bg-white/10 sm:hidden"
             aria-label="Ouvrir le menu"
           >
-            <span className="h-0.5 w-5 rounded-full bg-ink" />
-            <span className="h-0.5 w-5 rounded-full bg-ink" />
-            <span className="h-0.5 w-5 rounded-full bg-ink" />
+            <span className="h-0.5 w-5 rounded-full bg-white" />
+            <span className="h-0.5 w-5 rounded-full bg-white" />
+            <span className="h-0.5 w-5 rounded-full bg-white" />
           </button>
           <motion.div variants={item}>
           <Link
             to="/"
-            className="font-display text-lg font-semibold tracking-tight text-ink"
+            className="text-lg font-semibold tracking-tight text-white"
           >
             ManagerSyndicat
             </Link>
@@ -71,7 +71,7 @@ export function Header() {
                 <motion.span
                   key="sep"
                   variants={item}
-                  className="mx-1 hidden h-4 w-px bg-border sm:block"
+                  className="mx-1 hidden h-4 w-px bg-white/[0.15] sm:block"
                   aria-hidden
                 />
               );
@@ -81,7 +81,7 @@ export function Header() {
                 <motion.div key={nav.label} variants={item} className="hidden sm:block">
                   <Link
                     to={nav.to}
-                    className="rounded-md px-3 py-2 text-sm text-inkMuted transition-colors hover:text-ink"
+                    className="rounded-md px-3 py-2 text-sm text-white/60 transition-colors hover:text-white"
                   >
                     {nav.label}
                   </Link>
@@ -95,7 +95,7 @@ export function Header() {
                     href={nav.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-full bg-ink px-4 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                    className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-[#0a0a0a] transition-opacity hover:opacity-90"
                   >
                     {nav.label}
                   </a>
@@ -108,7 +108,7 @@ export function Header() {
                   href={nav.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-full border border-border bg-btnSecondary px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-btnSecondaryHover"
+                  className="rounded-full border border-white/[0.15] bg-transparent px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-white/10"
                 >
                   {nav.label}
                 </a>

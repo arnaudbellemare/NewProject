@@ -3,40 +3,42 @@ import { APP_URLS } from "../config";
 
 export function Footer() {
   return (
-    <footer className="border-t-2 border-accent/30 bg-surface">
-      <div className="mx-auto max-w-5xl px-6 py-12">
-        <div className="grid gap-10 md:grid-cols-3">
+    <footer className="border-t border-white/[0.08] bg-[#0a0a0a]">
+      <div className="mx-auto max-w-5xl px-6 py-16">
+        <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-4">
+          {/* Brand */}
           <div>
-            <p className="font-display text-lg font-semibold text-ink">
+            <p className="text-lg font-semibold text-white">
               ManagerSyndicat
             </p>
-            <p className="mt-2 text-sm text-inkMuted">
-              Gestion de copropriété simplifiée pour le Québec
+            <p className="mt-2 text-sm text-white/50">
+              Gestion de copropriété simplifiée pour le Québec.
             </p>
           </div>
-          <nav className="flex flex-col gap-2">
-            <p className="text-xs font-medium uppercase tracking-wider text-inkSubtle">
-              Navigation
+
+          {/* Produit */}
+          <nav className="flex flex-col gap-2.5">
+            <p className="font-mono text-xs font-medium uppercase tracking-wider text-white/30">
+              Produit
             </p>
-            <Link to="/" className="text-sm text-inkMuted hover:text-ink">
-              Accueil
-            </Link>
-            <Link to="/features" className="text-sm text-inkMuted hover:text-ink">
+            <Link to="/features" className="text-sm text-white/60 transition-colors hover:text-white">
               Fonctionnalités
             </Link>
-            <Link to="/pricing" className="text-sm text-inkMuted hover:text-ink">
+            <Link to="/pricing" className="text-sm text-white/60 transition-colors hover:text-white">
               Tarifs
             </Link>
           </nav>
-          <div className="flex flex-col gap-2">
-            <p className="text-xs font-medium uppercase tracking-wider text-inkSubtle">
+
+          {/* Portails */}
+          <nav className="flex flex-col gap-2.5">
+            <p className="font-mono text-xs font-medium uppercase tracking-wider text-white/30">
               Portails
             </p>
             <a
               href={APP_URLS.manager}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-inkMuted hover:text-ink"
+              className="text-sm text-white/60 transition-colors hover:text-white"
             >
               Espace syndic
             </a>
@@ -44,21 +46,33 @@ export function Footer() {
               href={APP_URLS.service}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-inkMuted hover:text-ink"
+              className="text-sm text-white/60 transition-colors hover:text-white"
             >
               Espace copropriétaire
             </a>
+          </nav>
+
+          {/* Contact */}
+          <div className="flex flex-col gap-2.5">
+            <p className="font-mono text-xs font-medium uppercase tracking-wider text-white/30">
+              Contact
+            </p>
             <a
               href="mailto:info@managersyndicat.com"
-              className="mt-2 text-sm text-inkMuted hover:text-ink"
+              className="text-sm text-white/60 transition-colors hover:text-white"
             >
               info@managersyndicat.com
             </a>
           </div>
         </div>
-        <div className="mt-10 border-t border-border pt-8 text-center text-sm text-inkMuted">
-          <p>© {new Date().getFullYear()} ManagerSyndicat</p>
-          <p className="mt-1 text-xs">Fait au Québec</p>
+
+        <hr className="mt-12 border-white/[0.08]" />
+
+        <div className="mt-8 flex flex-col items-center justify-between gap-2 sm:flex-row">
+          <p className="text-sm text-white/40">
+            &copy; {new Date().getFullYear()} ManagerSyndicat
+          </p>
+          <p className="text-xs text-white/30">Fait au Québec</p>
         </div>
       </div>
     </footer>

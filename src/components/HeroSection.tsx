@@ -1,50 +1,46 @@
 import { motion } from "framer-motion";
-import { ClipReveal } from "./ClipReveal";
-import { TextReveal } from "./TextReveal";
+import { FadeIn } from "./FadeIn";
 import { DiamondButton } from "./DiamondButton";
-import { useMouseParallax } from "../hooks/useMouseParallax";
 import { APP_URLS } from "../config";
 
 export function HeroSection() {
-  const { ref: parallaxRef, style: parallaxStyle } = useMouseParallax({ strength: 8, ease: 0.06 });
-
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-white via-white to-surface px-6 pt-24 pb-16 md:pt-32 md:pb-20">
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#0a0a0a] to-[#111111] px-6 pt-28 pb-20 md:pt-40 md:pb-28">
+      {/* Subtle radial glow */}
       <div
-        ref={parallaxRef}
-        style={parallaxStyle}
-        className="pointer-events-none absolute -top-32 -right-32 h-[500px] w-[500px] rounded-full bg-accent/5 blur-3xl"
+        className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 h-[600px] w-[800px] rounded-full bg-accent/[0.04] blur-[120px]"
         aria-hidden
       />
       <div className="relative mx-auto max-w-4xl">
-        <TextReveal
-          as="h1"
-          delay={0}
-          staggerDelay={0.04}
-          className="font-display text-4xl font-medium tracking-tight text-ink md:text-6xl lg:text-7xl"
-        >
-          Nous avons tracé notre propre chemin.
-        </TextReveal>
-        <ClipReveal as="p" delay={0.1} duration={0.7} className="mt-8 max-w-2xl text-lg leading-relaxed text-inkMuted md:text-xl">
-          ManagerSyndicat a été conçu pour simplifier la gestion de
-          copropriété au Québec : comptabilité, documents, approbations.
-        </ClipReveal>
-        <ClipReveal as="blockquote" delay={0.2} duration={0.7} className="mt-16 font-display text-xl italic leading-relaxed text-ink md:text-2xl">
-          &ldquo;Quand la technologie simplifie la gestion au quotidien,
-          les syndicats peuvent se concentrer sur ce qui compte :
-          les copropriétaires et l&apos;immeuble.&rdquo;
-        </ClipReveal>
+        <FadeIn>
+          <h1 className="text-4xl font-bold tracking-tight text-white md:text-6xl lg:text-7xl">
+            <span className="block">La gestion de copropriété</span>
+            <span className="block text-accent">simplifiée.</span>
+          </h1>
+        </FadeIn>
+        <FadeIn delay={0.1}>
+          <p className="mt-6 font-mono text-xs font-medium uppercase tracking-[0.2em] text-white/40 md:text-sm">
+            Comptabilité &middot; Documents &middot; Approbations pour les syndicats du Québec
+          </p>
+        </FadeIn>
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.4, ease: [0.25, 0.1, 0.25, 1] }}
-          className="mt-10 flex flex-wrap gap-4"
+          transition={{ duration: 0.5, delay: 0.3, ease: [0.25, 0.1, 0.25, 1] }}
+          className="mt-10 flex flex-wrap items-center gap-4"
         >
-          <DiamondButton to="/features">Découvrir</DiamondButton>
-          <DiamondButton href={APP_URLS.manager} variant="secondary">
-            Se connecter
+          <DiamondButton href={APP_URLS.manager}>
+            Commencer gratuitement
+          </DiamondButton>
+          <DiamondButton to="/features" variant="secondary">
+            Découvrir
           </DiamondButton>
         </motion.div>
+        <FadeIn delay={0.4}>
+          <p className="mt-6 text-sm text-white/30">
+            aucune carte de crédit requise &middot; essai 14 jours
+          </p>
+        </FadeIn>
       </div>
     </section>
   );

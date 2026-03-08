@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
 
 type DiamondButtonProps = {
   to?: string;
@@ -9,10 +8,6 @@ type DiamondButtonProps = {
   className?: string;
 };
 
-const clipPathHex =
-  "polygon(12px 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0 50%)";
-const clipPathRect = "polygon(0 0, 100% 0, 100% 50%, 100% 100%, 0 100%, 0 50%)";
-
 export function DiamondButton({
   to,
   href,
@@ -21,10 +16,11 @@ export function DiamondButton({
   className = "",
 }: DiamondButtonProps) {
   const base =
-    "group relative inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold overflow-visible";
-  const primary = "bg-ink text-white hover:bg-ink/95";
+    "group relative inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-200";
+  const primary =
+    "bg-white text-[#0a0a0a] hover:opacity-90 hover:scale-[1.02]";
   const secondary =
-    "border border-border bg-white text-ink hover:border-inkSubtle hover:bg-surface";
+    "border border-white/[0.15] bg-transparent text-white hover:bg-white/10";
 
   const shared = `${base} ${variant === "primary" ? primary : secondary} ${className}`;
 
@@ -47,29 +43,19 @@ export function DiamondButton({
     </>
   );
 
-  const MotionLink = motion(Link);
-  const MotionA = motion.a;
-
-  const motionProps = {
-    initial: { clipPath: clipPathHex },
-    whileHover: { clipPath: clipPathRect },
-    transition: { duration: 0.3 },
-    className: shared,
-  };
-
   if (to) {
     return (
-      <MotionLink to={to} {...motionProps}>
+      <Link to={to} className={shared}>
         {content}
-      </MotionLink>
+      </Link>
     );
   }
 
   if (href) {
     return (
-      <MotionA href={href} {...motionProps}>
+      <a href={href} target="_blank" rel="noopener noreferrer" className={shared}>
         {content}
-      </MotionA>
+      </a>
     );
   }
 

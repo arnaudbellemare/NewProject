@@ -60,31 +60,31 @@ export function FeaturesPage() {
         jsonLd={FAQ_LD}
       />
       <div className="mx-auto max-w-3xl px-6 py-20 md:py-28">
-        <span className="inline-block rounded-full bg-tag px-3 py-1 text-xs font-medium uppercase tracking-wider text-inkMuted">
+        <span className="inline-block rounded-full border border-accent/20 bg-accent/10 px-3 py-1 text-xs font-medium uppercase tracking-wider text-accent">
           Plateforme
         </span>
-        <h1 className="mt-4 font-display text-3xl font-medium tracking-tight text-ink md:text-4xl">
+        <h1 className="mt-4 text-3xl font-bold tracking-tight text-white md:text-4xl">
           Fonctionnalités
         </h1>
-        <p className="mt-4 text-inkMuted">
+        <p className="mt-4 text-white/50">
           Tout ce dont vous avez besoin pour gérer votre syndicat et votre
           copropriété.
         </p>
 
-        <div className="mt-14 space-y-12">
+        <div className="mt-14 space-y-0">
           {features.map((f, i) => {
             const Icon = f.icon;
             return (
               <FadeIn key={f.title} delay={i * 0.08}>
-                <div className="flex gap-4 rounded-lg border-b border-border pb-12 transition-colors last:border-0 last:pb-0 hover:bg-surface/50">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-accent/10 text-accent">
+                <div className="flex gap-4 border-b border-white/[0.08] py-10 transition-colors last:border-0 hover:bg-white/[0.02]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-accent/20 bg-accent/10 text-accent">
                     <Icon />
                   </div>
                   <div>
-                    <h2 className="font-display text-xl font-medium text-ink">
+                    <h2 className="text-xl font-semibold text-white">
                       {f.title}
                     </h2>
-                    <p className="mt-3 leading-relaxed text-inkMuted">
+                    <p className="mt-3 leading-relaxed text-white/50">
                       {f.description}
                     </p>
                   </div>
@@ -97,13 +97,13 @@ export function FeaturesPage() {
         <div className="mt-16 flex flex-wrap gap-4">
           <Link
             to="/"
-            className="rounded-full bg-btnSecondary px-6 py-3 text-sm font-semibold text-ink hover:bg-btnSecondaryHover"
+            className="rounded-full border border-white/[0.15] bg-transparent px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
           >
             Retour
           </Link>
           <Link
             to="/pricing"
-            className="rounded-full border border-border px-6 py-3 text-sm font-semibold text-ink hover:border-borderStrong"
+            className="rounded-full border border-white/[0.15] bg-transparent px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
           >
             Tarifs
           </Link>

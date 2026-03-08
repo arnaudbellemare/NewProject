@@ -42,7 +42,7 @@ export function MobileMenu({ navItems, isOpen, onClose }: MobileMenuProps) {
       {isOpen && (
         <>
           <motion.div
-            className="fixed inset-0 z-40 bg-ink/20 backdrop-blur-sm sm:hidden"
+            className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm sm:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -51,7 +51,7 @@ export function MobileMenu({ navItems, isOpen, onClose }: MobileMenuProps) {
             aria-hidden
           />
           <motion.div
-            className="fixed left-0 right-0 top-0 z-50 border-b border-border bg-white shadow-lg sm:hidden"
+            className="fixed left-0 right-0 top-0 z-50 border-b border-white/[0.08] bg-[#111111] shadow-lg sm:hidden"
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
@@ -60,7 +60,7 @@ export function MobileMenu({ navItems, isOpen, onClose }: MobileMenuProps) {
             <nav className="flex flex-col gap-1 px-6 py-6">
               {navItems.map((nav, i) => {
                 if (nav.type === "separator") {
-                  return <hr key="sep" className="my-2 border-border" />;
+                  return <hr key="sep" className="my-2 border-white/[0.08]" />;
                 }
                 if (nav.type === "link") {
                   return (
@@ -68,7 +68,7 @@ export function MobileMenu({ navItems, isOpen, onClose }: MobileMenuProps) {
                       <Link
                         to={nav.to}
                         onClick={onClose}
-                        className="block rounded-lg px-4 py-3 text-base font-medium text-ink hover:bg-surface"
+                        className="block rounded-lg px-4 py-3 text-base font-medium text-white hover:bg-white/10"
                       >
                         {nav.label}
                       </Link>
@@ -83,7 +83,7 @@ export function MobileMenu({ navItems, isOpen, onClose }: MobileMenuProps) {
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={onClose}
-                        className="block rounded-full bg-ink px-4 py-3 text-center text-base font-semibold text-white"
+                        className="block rounded-full bg-white px-4 py-3 text-center text-base font-semibold text-[#0a0a0a]"
                       >
                         {nav.label}
                       </a>
@@ -97,7 +97,7 @@ export function MobileMenu({ navItems, isOpen, onClose }: MobileMenuProps) {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={onClose}
-                      className="block rounded-full border border-border px-4 py-3 text-center text-base font-semibold text-ink"
+                      className="block rounded-full border border-white/[0.15] px-4 py-3 text-center text-base font-semibold text-white hover:bg-white/10"
                     >
                       {nav.label}
                     </a>

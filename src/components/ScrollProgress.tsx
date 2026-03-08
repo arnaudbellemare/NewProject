@@ -17,7 +17,7 @@ export function ScrollProgress() {
 
   return (
     <div
-      className="fixed left-0 right-0 top-0 z-50 h-0.5 bg-border"
+      className="fixed left-0 right-0 top-0 z-[60] h-0.5 bg-transparent"
       aria-hidden
     >
       <motion.div
