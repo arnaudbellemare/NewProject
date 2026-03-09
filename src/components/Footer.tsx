@@ -8,7 +8,7 @@ export function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-4">
           {/* Brand */}
           <div>
-            <p className="font-display text-lg font-bold tracking-tight text-white">
+            <p className="font-sans text-lg font-bold tracking-tight text-white">
               Nestreva
             </p>
             <p className="mt-2 text-sm text-white/50">

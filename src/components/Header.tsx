@@ -58,7 +58,7 @@ export function Header() {
           <motion.div variants={item}>
           <Link
             to="/"
-            className="font-display text-lg font-bold tracking-tight text-white"
+            className="font-sans text-lg font-bold tracking-tight text-white"
           >
             Nestreva
             </Link>
@@ -95,7 +95,7 @@ export function Header() {
                     href={nav.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-full bg-white px-4 py-2 text-sm font-display font-semibold tracking-tight text-[#0a0a0a] transition-opacity hover:opacity-90"
+                    className="rounded-full bg-white px-4 py-2 text-sm font-sans font-semibold tracking-tight text-[#0a0a0a] transition-opacity hover:opacity-90"
                   >
                     {nav.label}
                   </a>
@@ -108,7 +108,7 @@ export function Header() {
                   href={nav.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-full border border-white/[0.15] bg-transparent px-4 py-2 text-sm font-display font-semibold tracking-tight text-white transition-colors hover:bg-white/10"
+                  className="rounded-full border border-white/[0.15] bg-transparent px-4 py-2 text-sm font-sans font-semibold tracking-tight text-white transition-colors hover:bg-white/10"
                 >
                   {nav.label}
                 </a>

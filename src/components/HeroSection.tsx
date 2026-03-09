@@ -50,7 +50,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.15, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="font-display font-bold text-[clamp(2.5rem,6vw,4.5rem)] lg:text-[clamp(3.5rem,7vw,5.5rem)] leading-[1.05] tracking-tight text-white mb-5"
+          className="font-sans font-bold text-[clamp(2.5rem,6vw,4.5rem)] lg:text-[clamp(3.5rem,7vw,5.5rem)] leading-[1.05] tracking-tight text-white mb-5"
         >
           <motion.span
             className="block"
@@ -111,7 +111,7 @@ export function HeroSection() {
             transition={{ duration: 0.5, times: [0, 0.5, 1] }}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
-            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-display font-semibold text-[15px] tracking-tight hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
+            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-sans font-semibold text-[15px] tracking-tight hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
           >
             Espace syndic
             <span className="text-sm" aria-hidden="true">→</span>
@@ -124,7 +124,7 @@ export function HeroSection() {
             transition={{ duration: 0.5, times: [0, 0.5, 1] }}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
-            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-display font-semibold text-[15px] tracking-tight hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
+            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-sans font-semibold text-[15px] tracking-tight hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
           >
             Espace copropriétaire
             <span className="text-sm" aria-hidden="true">→</span>
