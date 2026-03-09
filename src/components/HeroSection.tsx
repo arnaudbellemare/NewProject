@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { APP_URLS } from "../config";
 
@@ -13,6 +14,13 @@ const partnerLogos = [
 ];
 
 export function HeroSection() {
+  const [portalHighlight, setPortalHighlight] = useState(false);
+
+  const triggerPortalAnimation = () => {
+    setPortalHighlight(true);
+    setTimeout(() => setPortalHighlight(false), 800);
+  };
+
   return (
     <section
       className="relative w-full min-h-screen flex flex-col justify-between items-center overflow-hidden bg-[#0a0a0a]"
@@ -71,21 +79,23 @@ export function HeroSection() {
           Syndicat de copropriété et gestion locative à Montréal
         </motion.p>
 
-        <motion.a
-          href="#specification"
+        <motion.button
+          type="button"
+          onClick={triggerPortalAnimation}
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.8 }}
           whileHover={{ scale: 1.02 }}
           whileTap={{ scale: 0.98 }}
-          className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-neutral-700 text-white mb-10 transition-colors duration-300"
+          className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-neutral-700 text-white mb-10 transition-colors duration-300 cursor-pointer"
         >
           <span className="w-1.5 h-1.5 rounded-full shrink-0 animate-flash-green bg-velora-green" aria-hidden />
+          <span className="text-white text-sm inline-block -rotate-90" aria-hidden>↵</span>
           <span className="font-sans text-xs font-medium uppercase tracking-wider">
             Découvrez nos services
           </span>
-          <span className="text-white text-sm" aria-hidden>→</span>
-        </motion.a>
+          <span className="text-white text-sm inline-block -rotate-90" aria-hidden>↵</span>
+        </motion.button>
 
         <motion.div
           initial={{ opacity: 0 }}
@@ -97,6 +107,8 @@ export function HeroSection() {
             href={APP_URLS.manager}
             target="_blank"
             rel="noopener noreferrer"
+            animate={portalHighlight ? { scale: [1, 1.1, 1] } : {}}
+            transition={{ duration: 0.5, times: [0, 0.5, 1] }}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
             className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-sans font-semibold text-base hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
@@ -108,6 +120,8 @@ export function HeroSection() {
             href={APP_URLS.service}
             target="_blank"
             rel="noopener noreferrer"
+            animate={portalHighlight ? { scale: [1, 1.1, 1] } : {}}
+            transition={{ duration: 0.5, times: [0, 0.5, 1] }}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
             className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-sans font-semibold text-base hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
