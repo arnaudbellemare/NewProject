@@ -94,7 +94,7 @@ export function HeroSection() {
           <span className="font-sans text-xs font-medium uppercase tracking-wider">
             Découvrez nos services
           </span>
-          <span className="text-white text-sm inline-block -rotate-90" aria-hidden>↵</span>
+          <span className="text-white text-sm inline-block -rotate-90 scale-x-[-1]" aria-hidden>↵</span>
         </motion.button>
 
         <motion.div
