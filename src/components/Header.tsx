@@ -60,7 +60,7 @@ export function Header() {
             to="/"
             className="text-lg font-semibold tracking-tight text-white"
           >
-            ManagerSyndicat
+            Nestreva
             </Link>
           </motion.div>
         </div>

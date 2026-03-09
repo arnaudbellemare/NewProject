@@ -91,16 +91,16 @@ export function HeroSection() {
         >
           <span className="w-1.5 h-1.5 rounded-full shrink-0 animate-flash-green bg-velora-green" aria-hidden />
           <span className="text-white inline-flex items-center shrink-0" aria-hidden>
-            <svg viewBox="0 0 14 16" className="w-3.5 h-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M2 0v14M2 14h8" />
+            <svg viewBox="0 0 16 16" className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M2 2h12M8 2v8M5 10l3 4 3-4Z" />
             </svg>
           </span>
           <span className="font-sans text-xs font-medium uppercase tracking-wider">
             Découvrez nos services
           </span>
           <span className="text-white inline-flex items-center shrink-0" aria-hidden>
-            <svg viewBox="0 0 14 16" className="w-3.5 h-4 scale-x-[-1]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M2 0v14M2 14h8" />
+            <svg viewBox="0 0 16 16" className="w-4 h-4 scale-x-[-1]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M2 2h12M8 2v8M5 10l3 4 3-4Z" />
             </svg>
           </span>
         </motion.button>

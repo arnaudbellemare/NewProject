@@ -11,7 +11,7 @@ const FAQ_LD = {
       name: "Quel logiciel pour gérer un syndicat ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ManagerSyndicat est un logiciel de gestion de syndicat et copropriété pour le Québec avec comptabilité, documents, demandes et approbations.",
+        text: "Nestreva est un logiciel de gestion de syndicat et copropriété pour le Québec avec comptabilité, documents, demandes et approbations.",
       },
     },
     {
@@ -19,7 +19,7 @@ const FAQ_LD = {
       name: "Comment choisir un logiciel de syndicat ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Évaluez la comptabilité, la gestion documentaire, l'approbation des paiements PAD et le portail copropriétaires. ManagerSyndicat intègre tous ces éléments.",
+        text: "Évaluez la comptabilité, la gestion documentaire, l'approbation des paiements PAD et le portail copropriétaires. Nestreva intègre tous ces éléments.",
       },
     },
   ],
@@ -53,7 +53,7 @@ export function FeaturesPage() {
   return (
     <>
       <SeoHead
-        title="Fonctionnalités – Logiciel gestion syndicat | ManagerSyndicat"
+        title="Fonctionnalités – Logiciel gestion syndicat | Nestreva"
         description="Comptabilité, gestion documentaire, demandes, approbations, rapports financiers pour votre copropriété au Québec."
         path="/features"
         keywords="logiciel syndicat, gestion copropriété, comptabilité syndicat, PAD"

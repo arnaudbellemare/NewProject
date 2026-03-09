@@ -11,7 +11,7 @@ import { APP_URLS } from "../config";
 const JSON_LD = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "ManagerSyndicat",
+  name: "Nestreva",
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",
   description:
@@ -27,7 +27,7 @@ const JSON_LD = {
 };
 
 const newsItems = [
-  { date: "Mars 2025", category: "Produit", title: "ManagerSyndicat lance l'approbation des paiements PAD" },
+  { date: "Mars 2025", category: "Produit", title: "Nestreva lance l'approbation des paiements PAD" },
   { date: "Février 2025", category: "Nouveauté", title: "Portail copropriétaire : consultation des frais et documents" },
   { date: "Janvier 2025", category: "Fonctionnalité", title: "Gestion documentaire et procès-verbaux en ligne" },
   { date: "Décembre 2024", category: "Produit", title: "Comptabilité et plan comptable pour syndicats" },
@@ -88,7 +88,7 @@ function getInitials(name: string): string {
 
 const testimonials = [
   {
-    quote: "ManagerSyndicat nous a fait gagner un temps fou sur la comptabilité et les PV.",
+    quote: "Nestreva nous a fait gagner un temps fou sur la comptabilité et les PV.",
     name: "Marie L.",
     role: "Syndic bénévole",
   },
@@ -103,7 +103,7 @@ export function LandingPage() {
   return (
     <>
       <SeoHead
-        title="ManagerSyndicat – Logiciel de gestion de syndicat | Québec"
+        title="Nestreva – Logiciel de gestion de syndicat | Québec"
         description="Logiciel de gestion de syndicat et copropriété pour le Québec. Comptabilité, documents, approbations."
         path="/"
         keywords="syndicat, copropriété, gestion immeuble, condo, Québec, logiciel syndicat"
@@ -118,7 +118,7 @@ export function LandingPage() {
           <div className="mx-auto max-w-5xl">
             <InView>
               <p className="text-center font-mono text-xs font-medium uppercase tracking-[0.2em] text-white/30">
-                50+ syndicats au Québec font confiance à ManagerSyndicat
+                50+ syndicats au Québec font confiance à Nestreva
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 {capabilities.map((cap) => (

@@ -9,7 +9,7 @@ export function Footer() {
           {/* Brand */}
           <div>
             <p className="text-lg font-semibold text-white">
-              ManagerSyndicat
+              Nestreva
             </p>
             <p className="mt-2 text-sm text-white/50">
               Gestion de copropriété simplifiée pour le Québec.
@@ -58,10 +58,10 @@ export function Footer() {
               Contact
             </p>
             <a
-              href="mailto:info@managersyndicat.com"
+              href="mailto:info@nestreva.com"
               className="text-sm text-white/60 transition-colors hover:text-white"
             >
-              info@managersyndicat.com
+              info@nestreva.com
             </a>
           </div>
         </div>
@@ -70,7 +70,7 @@ export function Footer() {
 
         <div className="mt-8 flex flex-col items-center justify-between gap-2 sm:flex-row">
           <p className="text-sm text-white/40">
-            &copy; {new Date().getFullYear()} ManagerSyndicat
+            &copy; {new Date().getFullYear()} Nestreva
           </p>
           <p className="text-xs text-white/30">Fait au Québec</p>
         </div>

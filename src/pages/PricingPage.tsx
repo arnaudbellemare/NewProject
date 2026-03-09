@@ -15,8 +15,8 @@ export function PricingPage() {
   return (
     <>
       <SeoHead
-        title="Tarifs – ManagerSyndicat | Logiciel gestion syndicat Québec"
-        description="Tarifs et plans ManagerSyndicat. Logiciel de gestion de syndicat et copropriété pour le Québec. Contactez-nous pour une démo ou un essai gratuit."
+        title="Tarifs – Nestreva | Logiciel gestion syndicat Québec"
+        description="Tarifs et plans Nestreva. Logiciel de gestion de syndicat et copropriété pour le Québec. Contactez-nous pour une démo ou un essai gratuit."
         path="/pricing"
         keywords="tarif logiciel syndicat, prix gestion copropriété, logiciel syndicat Québec"
       />

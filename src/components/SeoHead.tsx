@@ -39,7 +39,7 @@ export function SeoHead({
     setMeta("og:title", title, true);
     setMeta("og:description", description, true);
     setMeta("og:locale", "fr_CA", true);
-    setMeta("og:site_name", "ManagerSyndicat", true);
+    setMeta("og:site_name", "Nestreva", true);
     if (ogImage) setMeta("og:image", ogImage, true);
     setMeta("twitter:card", "summary_large_image");
     setMeta("twitter:title", title);

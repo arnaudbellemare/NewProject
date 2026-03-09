@@ -2,7 +2,7 @@
  * Base URL for SEO (canonical, og:url). In production, set via VITE_SITE_URL.
  */
 export const SITE_URL =
-  import.meta.env.VITE_SITE_URL || "https://managersyndicat.com";
+  import.meta.env.VITE_SITE_URL || "https://nestreva.com";
 
 /**
  * App login URLs. In production, set via env vars.
