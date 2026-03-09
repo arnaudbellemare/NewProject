@@ -58,7 +58,7 @@ export function Header() {
           <motion.div variants={item}>
           <Link
             to="/"
-            className="font-sans text-lg font-bold tracking-tight text-white"
+            className="font-serif text-lg font-bold tracking-tight text-white"
           >
             Nestreva
             </Link>

@@ -5,7 +5,8 @@ export default {
     extend: {
       fontFamily: {
         sans: ["Inter", "system-ui", "sans-serif"],
-        mono: ["JetBrains Mono", "ui-monospace", "monospace"],
+        serif: ["Playfair Display", "Georgia", "serif"],
+        mono: ["Inconsolata", "JetBrains Mono", "ui-monospace", "monospace"],
       },
       letterSpacing: {
         tighter: "-0.03em",

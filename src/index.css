@@ -14,7 +14,7 @@
     background-color: #0a0a0a;
   }
   h1, h2, h3 {
-    @apply font-sans font-bold tracking-tight;
+    @apply font-serif font-bold tracking-tight;
   }
   a, button {
     cursor: pointer;
