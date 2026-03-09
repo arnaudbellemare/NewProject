@@ -58,10 +58,10 @@ export function Header() {
           <motion.div variants={item}>
           <Link
             to="/"
-            className="font-serif text-lg font-bold tracking-tight text-white"
+            className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-white leading-none py-1"
           >
             Nestreva
-            </Link>
+          </Link>
           </motion.div>
         </div>
         <nav className="flex flex-wrap items-center justify-end gap-1 sm:gap-2">
