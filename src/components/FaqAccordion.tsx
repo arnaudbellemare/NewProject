@@ -8,9 +8,9 @@ type FaqItem = {
 
 const faqData: FaqItem[] = [
   {
-    question: "ManagerSyndicat est-il adapté aux syndicats du Québec ?",
+    question: "Nestreva est-il adapté aux syndicats du Québec ?",
     answer:
-      "Oui, ManagerSyndicat a été conçu spécifiquement pour les syndicats de copropriété au Québec. Le plan comptable, les rapports financiers et les flux d'approbation respectent les exigences québécoises.",
+      "Oui, Nestreva a été conçu spécifiquement pour les syndicats de copropriété au Québec. Le plan comptable, les rapports financiers et les flux d'approbation respectent les exigences québécoises.",
   },
   {
     question: "Combien coûte la plateforme ?",
@@ -25,7 +25,7 @@ const faqData: FaqItem[] = [
   {
     question: "Peut-on gérer les paiements PAD ?",
     answer:
-      "Oui, ManagerSyndicat intègre la gestion complète des prélèvements automatiques préautorisés (PAD), incluant les réquisitions de paiement et l'approbation des débits bancaires.",
+      "Oui, Nestreva intègre la gestion complète des prélèvements automatiques préautorisés (PAD), incluant les réquisitions de paiement et l'approbation des débits bancaires.",
   },
   {
     question: "Offrez-vous un essai gratuit ?",
@@ -35,7 +35,7 @@ const faqData: FaqItem[] = [
   {
     question: "Comment obtenir une démonstration ?",
     answer:
-      "Écrivez-nous à info@managersyndicat.com ou utilisez le bouton « Commencer gratuitement » pour planifier une démonstration personnalisée avec notre équipe.",
+      "Écrivez-nous à info@nestreva.com ou utilisez le bouton « Commencer gratuitement » pour planifier une démonstration personnalisée avec notre équipe.",
   },
 ];
 

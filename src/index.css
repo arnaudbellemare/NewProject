@@ -10,8 +10,11 @@
     -moz-osx-font-smoothing: grayscale;
   }
   body {
-    @apply font-sans text-ink;
+    @apply font-sans text-ink antialiased;
     background-color: #0a0a0a;
+  }
+  h1, h2, h3 {
+    @apply font-display font-bold tracking-tight;
   }
   a, button {
     cursor: pointer;
@@ -28,10 +31,10 @@
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#0a0a0a] transition-all duration-200 hover:opacity-90 hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-white/30;
+    @apply inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-display font-semibold tracking-tight text-[#0a0a0a] transition-all duration-200 hover:opacity-90 hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-white/30;
   }
   .btn-secondary {
-    @apply inline-flex items-center justify-center rounded-full border border-borderStrong bg-transparent px-6 py-3 text-sm font-semibold text-ink transition-all duration-200 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/20;
+    @apply inline-flex items-center justify-center rounded-full border border-borderStrong bg-transparent px-6 py-3 text-sm font-display font-semibold tracking-tight text-ink transition-all duration-200 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/20;
   }
   .section-divider {
     @apply border-t border-border;

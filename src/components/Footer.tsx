@@ -8,7 +8,7 @@ export function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-4">
           {/* Brand */}
           <div>
-            <p className="text-lg font-semibold text-white">
+            <p className="font-display text-lg font-bold tracking-tight text-white">
               Nestreva
             </p>
             <p className="mt-2 text-sm text-white/50">
@@ -18,7 +18,7 @@ export function Footer() {
 
           {/* Produit */}
           <nav className="flex flex-col gap-2.5">
-            <p className="font-mono text-xs font-medium uppercase tracking-wider text-white/30">
+            <p className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-white/30">
               Produit
             </p>
             <Link to="/features" className="text-sm text-white/60 transition-colors hover:text-white">
@@ -31,7 +31,7 @@ export function Footer() {
 
           {/* Portails */}
           <nav className="flex flex-col gap-2.5">
-            <p className="font-mono text-xs font-medium uppercase tracking-wider text-white/30">
+            <p className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-white/30">
               Portails
             </p>
             <a
@@ -54,7 +54,7 @@ export function Footer() {
 
           {/* Contact */}
           <div className="flex flex-col gap-2.5">
-            <p className="font-mono text-xs font-medium uppercase tracking-wider text-white/30">
+            <p className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-white/30">
               Contact
             </p>
             <a

@@ -50,7 +50,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.15, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="font-playfair font-bold text-[clamp(2.5rem,6vw,4.5rem)] lg:text-[clamp(3.5rem,7vw,5.5rem)] leading-[1.05] tracking-[-0.02em] text-white mb-5"
+          className="font-display font-bold text-[clamp(2.5rem,6vw,4.5rem)] lg:text-[clamp(3.5rem,7vw,5.5rem)] leading-[1.05] tracking-tight text-white mb-5"
         >
           <motion.span
             className="block"
@@ -74,7 +74,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.65 }}
-          className="font-sans text-lg lg:text-xl text-white/75 max-w-xl mb-8 mx-auto"
+          className="font-sans text-lg lg:text-xl text-white/70 max-w-xl mb-8 mx-auto font-medium"
         >
           Syndicat de copropriété et gestion locative à Montréal
         </motion.p>
@@ -91,7 +91,7 @@ export function HeroSection() {
         >
           <span className="w-1.5 h-1.5 rounded-full shrink-0 animate-flash-green bg-velora-green" aria-hidden />
           <span className="text-white text-base inline-block scale-x-[-1]" aria-hidden>↴</span>
-          <span className="font-sans text-xs font-medium uppercase tracking-wider">
+          <span className="font-sans text-[11px] font-semibold uppercase tracking-[0.18em] text-white/90">
             Découvrez nos services
           </span>
           <span className="text-white text-base" aria-hidden>↴</span>
@@ -111,7 +111,7 @@ export function HeroSection() {
             transition={{ duration: 0.5, times: [0, 0.5, 1] }}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
-            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-sans font-semibold text-base hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
+            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-display font-semibold text-[15px] tracking-tight hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
           >
             Espace syndic
             <span className="text-sm" aria-hidden="true">→</span>
@@ -124,7 +124,7 @@ export function HeroSection() {
             transition={{ duration: 0.5, times: [0, 0.5, 1] }}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
-            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-sans font-semibold text-base hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
+            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-display font-semibold text-[15px] tracking-tight hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
           >
             Espace copropriétaire
             <span className="text-sm" aria-hidden="true">→</span>
@@ -140,7 +140,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 0.9, y: 0 }}
               transition={{ duration: 0.5, delay: 0.5 + i * 0.05 }}
-              className="font-sans text-sm lg:text-base font-semibold text-white/90 tracking-wide"
+              className="font-sans text-sm lg:text-base font-medium text-white/80 tracking-wide"
             >
               {name}
             </motion.span>

@@ -63,7 +63,7 @@ export function FeaturesPage() {
         <span className="inline-block rounded-full border border-accent/20 bg-accent/10 px-3 py-1 text-xs font-medium uppercase tracking-wider text-accent">
           Plateforme
         </span>
-        <h1 className="mt-4 text-3xl font-bold tracking-tight text-white md:text-4xl">
+        <h1 className="font-display mt-4 text-3xl font-bold tracking-tight text-white md:text-4xl">
           Fonctionnalités
         </h1>
         <p className="mt-4 text-white/50">
@@ -81,7 +81,7 @@ export function FeaturesPage() {
                     <Icon />
                   </div>
                   <div>
-                    <h2 className="text-xl font-semibold text-white">
+                    <h2 className="font-display text-xl font-semibold tracking-tight text-white">
                       {f.title}
                     </h2>
                     <p className="mt-3 leading-relaxed text-white/50">

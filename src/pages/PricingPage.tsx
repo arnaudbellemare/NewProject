@@ -24,7 +24,7 @@ export function PricingPage() {
         <span className="inline-block rounded-full border border-accent/20 bg-accent/10 px-3 py-1 text-xs font-medium uppercase tracking-wider text-accent">
           Tarifs
         </span>
-        <h1 className="mt-4 text-3xl font-bold tracking-tight text-white md:text-4xl">
+        <h1 className="font-display mt-4 text-3xl font-bold tracking-tight text-white md:text-4xl">
           Tarifs
         </h1>
         <p className="mt-4 text-white/50">

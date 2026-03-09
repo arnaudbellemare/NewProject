@@ -117,7 +117,7 @@ export function LandingPage() {
         <section className="border-t border-white/[0.08] px-6 py-16 md:py-20">
           <div className="mx-auto max-w-5xl">
             <InView>
-              <p className="text-center font-mono text-xs font-medium uppercase tracking-[0.2em] text-white/30">
+              <p className="text-center font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-white/35">
                 50+ syndicats au Québec font confiance à Nestreva
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -156,7 +156,7 @@ export function LandingPage() {
         <section className="border-t border-white/[0.08] px-6 py-20 md:py-28">
           <div className="mx-auto max-w-5xl">
             <InView>
-              <h2 className="text-2xl font-bold tracking-tight text-white md:text-3xl">
+              <h2 className="font-display text-2xl font-bold tracking-tight text-white md:text-3xl">
                 De la paperasse à la simplicité
               </h2>
               <p className="mt-4 max-w-2xl text-white/50">
@@ -167,7 +167,7 @@ export function LandingPage() {
                   <FadeIn key={card.title} delay={i * 0.1}>
                     <div className={`rounded-xl border border-white/[0.08] border-t-2 ${card.color} bg-bgCard p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-cardHover`}>
                       <span className={`${card.iconColor}`}>{card.icon}</span>
-                      <h3 className="mt-4 text-lg font-semibold text-white">
+                      <h3 className="font-display mt-4 text-lg font-semibold tracking-tight text-white">
                         {card.title}
                       </h3>
                       <p className="mt-3 text-sm leading-relaxed text-white/50">
@@ -185,7 +185,7 @@ export function LandingPage() {
         <section className="border-t border-white/[0.08] px-6 py-16 md:py-20">
           <div className="mx-auto max-w-4xl">
             <FadeIn>
-              <h2 className="text-2xl font-bold tracking-tight text-white md:text-3xl">
+              <h2 className="font-display text-2xl font-bold tracking-tight text-white md:text-3xl">
                 Ce qu&apos;ils en pensent
               </h2>
               <p className="mt-2 text-white/50">
@@ -298,10 +298,10 @@ export function LandingPage() {
               </p>
               <p className="mt-2">
                 <a
-                  href="mailto:info@managersyndicat.com"
+                  href="mailto:info@nestreva.com"
                   className="text-accent transition-colors hover:text-accentHover"
                 >
-                  info@managersyndicat.com
+                  info@nestreva.com
                 </a>
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-4">
