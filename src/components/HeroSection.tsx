@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { APP_URLS } from "../config";
 
 const HERO_VIDEO = "/videos/hero-bg.mp4";
 
@@ -86,18 +87,35 @@ export function HeroSection() {
           <span className="text-white text-sm" aria-hidden>→</span>
         </motion.a>
 
-        <motion.a
-          href="#contact"
+        <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.9 }}
-          whileHover={{ scale: 1.03 }}
-          whileTap={{ scale: 0.98 }}
-          className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-sans font-semibold text-base hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
+          className="flex flex-wrap items-center justify-center gap-3"
         >
-          Parlez-nous
-          <span className="text-sm" aria-hidden="true">→</span>
-        </motion.a>
+          <motion.a
+            href={APP_URLS.manager}
+            target="_blank"
+            rel="noopener noreferrer"
+            whileHover={{ scale: 1.03 }}
+            whileTap={{ scale: 0.98 }}
+            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-sans font-semibold text-base hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
+          >
+            Espace syndic
+            <span className="text-sm" aria-hidden="true">→</span>
+          </motion.a>
+          <motion.a
+            href={APP_URLS.service}
+            target="_blank"
+            rel="noopener noreferrer"
+            whileHover={{ scale: 1.03 }}
+            whileTap={{ scale: 0.98 }}
+            className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-white/95 text-black font-sans font-semibold text-base hover:bg-white transition-colors duration-300 shadow-lg shadow-black/20"
+          >
+            Espace copropriétaire
+            <span className="text-sm" aria-hidden="true">→</span>
+          </motion.a>
+        </motion.div>
       </div>
 
       <div className="relative z-[2] w-full pb-12 lg:pb-16 px-6 lg:px-16">
